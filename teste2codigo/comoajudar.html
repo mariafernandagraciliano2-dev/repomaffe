@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como Ajudar - ODS 4</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 10vh;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 2em;
+    }
+
+    nav {
+      font-size: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* --- CONTEÚDO PRINCIPAL --- */
+    .topicos {
+      background-color: #f5f5f5;
+      padding: 60px;
+      border-radius: 10px;
+      margin: 100px auto 60px auto;
+      width: 85%;
+    }
+
+    .topicos h1 {
+      color: #0b2e10;
+      text-align: center;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+      font-family: "Titan One", sans-serif;
+      font-size: 2.8rem;
+      margin-bottom: 30px;
+    }
+
+    .topicos p.intro {
+      font-size: 21px;
+      line-height: 1.6;
+      text-align: center;
+      margin-bottom: 50px;
+      color: #161616;
+    }
+
+    /* --- QUADRADOS DOS TÓPICOS --- */
+    .quadrados {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 35px;
+    }
+
+    .quadrado {
+      background-color: #e9f9ec; /* tom mais claro de verde bebê */
+      border-left: 12px solid #1b4332; /* verde escuro */
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .quadrado:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .quadrado h2 {
+      color: #1b4332;
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+      font-family: "Titan One", sans-serif;
+    }
+
+    .quadrado p {
+      font-size: 19px;
+      color: #161616;
+      line-height: 1.7;
+    }
+
+    footer {
+      max-width: 100%;
+      background-color: #114d19;
+      height: 8vh;
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    footer p {
+      line-height: 1.6;
+      color: #fff;
+      font-size: 20px;
+      align-items: center;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Educação de Qualidade - ODS 4</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="metas.html">Metas</a>
+      <a href="comoajudar.html">Como ajudar?</a>
+    </nav>
+  </header>
+
+  <section class="topicos">
+    <h1>Como Ajudar na Educação de Qualidade</h1>
+    <p class="intro">
+      A Educação de Qualidade é construída por todos nós.  
+      Com pequenas atitudes, é possível transformar vidas e abrir portas para um futuro mais justo e sustentável.
+    </p>
+
+    <div class="quadrados">
+      <div class="quadrado">
+        <h2>1. Doe materiais escolares</h2>
+        <p>Ajude estudantes que enfrentam dificuldades fornecendo materiais como livros, cadernos e mochilas. Um pequeno gesto pode fazer grande diferença.</p>
+      </div>
+
+      <div class="quadrado">
+        <h2>2. Seja voluntário</h2>
+        <p>Compartilhe seu tempo e conhecimento! Dê aulas de reforço, auxilie em bibliotecas ou participe de projetos educativos em ONGs.</p>
+      </div>
+
+      <div class="quadrado">
+        <h2>3. Apoie projetos educacionais</h2>
+        <p>Existem muitas iniciativas que promovem o acesso à educação gratuita e inclusiva. Contribuir financeiramente ou com divulgação é um grande passo.</p>
+      </div>
+
+      <div class="quadrado">
+        <h2>4. Incentive a leitura</h2>
+        <p>Monte uma pequena biblioteca comunitária, doe livros ou incentive familiares e amigos a lerem regularmente.</p>
+      </div>
+
+      <div class="quadrado">
+        <h2>5. Promova a inclusão</h2>
+        <p>Apoie escolas e projetos que acolham pessoas com deficiência, povos indígenas e comunidades vulneráveis, garantindo o direito à aprendizagem de todos.</p>
+      </div>
+
+      <div class="quadrado">
+        <h2>6. Valorize os professores</h2>
+        <p>Os educadores são pilares da transformação. Respeite, apoie e reconheça a importância do trabalho docente em sua comunidade.</p>
+      </div>
+
+      <div class="quadrado">
+        <h2>7. Espalhe o ODS 4</h2>
+        <p>Use suas redes sociais para divulgar o Objetivo de Desenvolvimento Sustentável 4 e inspirar outras pessoas a fazerem parte dessa mudança positiva.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Feito por: Maria Fernanda Dias Graciliano</p>
+  </footer>
+</body>
+
+</html>

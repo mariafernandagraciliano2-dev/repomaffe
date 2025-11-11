@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Primeiro Site</title>
+  <link rel="stylesheet" href="sobre.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 10vh;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 2em;
+    }
+
+    nav {
+      font-size: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    .topicos {
+      background-color: #f5f5f5;
+      padding: 40px;
+      border-radius: 10px;
+      margin: 100px auto 40px;
+      width: 80%;
+      text-align: left;
+    }
+
+    .topicos h1 {
+      color: #0b2e10;
+      text-align: center;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+      font-family: "Titan One", sans-serif;
+    }
+
+    .topicos p {
+      font-size: 20px;
+      line-height: 1.5;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 3rem;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 280px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.2s;
+      border: 2px solid #a5d6a7;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card h2 {
+      color: #388e3c;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #000;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #66bb6a;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #4caf50;
+    }
+
+    footer {
+      background-color: #114d19;
+      height: 8vh;
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    footer p {
+      color: #fff;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Educação de Qualidade - ODS 4</h1>
+    <nav>
+      <a href="index2.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="metas.html">Metas</a>
+      <a href="comoajudar.html">Como ajudar?</a>
+    </nav>
+  </header>
+
+  <section class="topicos">
+    <h1>Sobre o ODS 4</h1>
+    <p>A ODS 4 tem como objetivo garantir uma educação inclusiva, equitativa e de qualidade para todos. Ela busca que crianças, jovens e adultos tenham acesso ao ensino básico gratuito e a oportunidades de aprendizagem ao longo da vida.
+
+Entre suas metas estão eliminar desigualdades de gênero, incluir pessoas com deficiência, valorizar os professores e promover o desenvolvimento de habilidades para o trabalho e a cidadania.
+
+Investir em educação é essencial para reduzir desigualdades e construir um futuro mais justo e sustentável....</p>
+    <br>
+    <img src="/img/imgfundo.jpg" alt="Educação de qualidade" width="800px" style="display:block; margin:0 auto;">
+  </section>
+
+  <section class="container">
+    <article class="card">
+      <img src="./img/training.png" alt="" width="80px">
+      <h2>Voluntariado</h2>
+      <p>Oficinas simples, leitura com crianças ou aulas de reforço. Uma hora por semana já ajuda muito.</p>
+      <a class="btn" href="mailto:contato@seuemail.com?subject=Quero%20voluntariar">Quero ser voluntário</a>
+    </article>
+
+    <article class="card">
+      <img src="./img/rocket-lunch.png" alt="" width="80px">
+      <h2>Doações</h2>
+      <p>Doações em dinheiro ou material escolar. Qualquer valor ou material faz diferença.</p>
+      <a class="btn" href="#">Doar (exemplo)</a>
+    </article>
+
+    <article class="card">
+      <img src="./img/science.png" alt="" width="80px">
+      <h2>Compartilhar conhecimento</h2>
+      <p>Envie planos de aula, listas de leitura ou arquivos para que professores possam usar.</p>
+      <a class="btn" href="#">Enviar recurso</a>
+    </article>
+  </section>
+
+  <footer>
+    <p>Feito por: Maria Fernanda Dias Graciliano</p>
+  </footer>
+
+</body>
+</html>
